@@ -21,7 +21,7 @@
   <link rel="preload" href="/assets/fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ArefRuqaa-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/Figtree.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=7">
+  <link rel="stylesheet" href="/assets/css/style.css?v=1796047500">
   <script src="/assets/js/theme.js"></script>
 </head>
 <body data-product="wasel">
@@ -59,8 +59,8 @@
             <li>Android 8.0+</li>
           </ul>
           <div class="btn-row">
-            <a class="btn btn-solid" href="#how">See how it works <span aria-hidden="true">↓</span></a>
-            <a class="btn btn-line" href="#get">Get the app</a>
+            <a class="btn btn-solid" href="#try">Try it live <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-line" href="https://play.google.com/store/apps/details?id=khatt.app.wasel" rel="noopener">Get it on Google Play</a>
           </div>
         </div>
         <div class="p-media">
@@ -70,8 +70,61 @@
       </div>
     </section>
 
+    <div class="marquee" role="group" aria-label="Wasel at a glance: Bluetooth Low Energy, end-to-end encrypted, no signal needed, no account, safe check-in, stealth mode, Carrier Pigeon, 20 languages">
+      <div class="marquee-track">
+        <div class="marquee-set"><span>Bluetooth Low Energy</span><span>End-to-end encrypted</span><span>No signal needed</span><span>No account</span><span>Safe check-in</span><span>Stealth mode</span><span>Carrier Pigeon</span><span>20 languages</span><span lang="ar" dir="rtl" class="ar">وصل</span></div>
+        <div class="marquee-set" aria-hidden="true"><span>Bluetooth Low Energy</span><span>End-to-end encrypted</span><span>No signal needed</span><span>No account</span><span>Safe check-in</span><span>Stealth mode</span><span>Carrier Pigeon</span><span>20 languages</span><span lang="ar" dir="rtl" class="ar">وصل</span></div>
+      </div>
+    </div>
+
     <div class="trail">
       <div class="spine" aria-hidden="true"><svg viewBox="0 0 2 1000" preserveAspectRatio="none" width="100%" height="100%" fill="none" stroke-width="2"><path class="spine-track" d="M1 0V1000" vector-effect="non-scaling-stroke"/><path class="spine-fill" d="M1 0V1000" pathLength="1" vector-effect="non-scaling-stroke" stroke-dasharray="1" stroke-dashoffset="1"/></svg><span class="pen"></span></div>
+
+    <section class="sec" id="try">
+      <div class="wrap">
+        <span class="node" aria-hidden="true"></span>
+        <div class="sec-head">
+          <span class="kicker reveal">Try it live</span>
+          <h2 class="reveal d1">Don't read about it. <em>Use it.</em></h2>
+          <p class="reveal d2">This is a working copy of Wasel running in your browser, with made-up friends. Tap the phone like it's yours, or pick a story and watch a note travel from phone to phone.</p>
+        </div>
+        <div class="demo">
+          <div class="demo-side">
+            <ol class="sc-list">
+              <li><button class="sc" type="button" data-sc="mesh"><span class="sc-n">01</span><span><b>Message someone out of range</b><small>Hop through other phones</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="voice"><span class="sc-n">02</span><span><b>Send a voice note</b><small>Encrypted, only to them</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="friend"><span class="sc-n">03</span><span><b>Add a friend in person</b><small>Scan their code</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="safe"><span class="sc-n">04</span><span><b>Tap “I’m safe”</b><small>One note to people you trust</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="carry"><span class="sc-n">05</span><span><b>Your phone helps others</b><small>Carry sealed envelopes</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="stealth"><span class="sc-n">06</span><span><b>Go stealth</b><small>Receive without being seen</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="ar"><span class="sc-n">07</span><span><b>Switch to Arabic</b><small>Right-to-left</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="fresh"><span class="sc-n">08</span><span><b>Fresh start</b><small>Hold to wipe everything</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+            </ol>
+            <div class="demo-cap" id="demo-cap" aria-live="polite"><span class="cap-step" id="demo-cap-step"></span><p id="demo-cap-text">Pick a story, or just start tapping the phone.</p></div>
+            <div class="btn-row">
+              <button class="btn btn-solid" type="button" id="demo-sim">Simulate a nearby phone</button>
+              <button class="btn btn-line" type="button" id="demo-reset">Reset data</button>
+            </div>
+            <p class="demo-note">Synthetic people and messages only. Message delivery is simulated in your browser, and nothing is stored or sent anywhere. The real app talks to real phones over Bluetooth Low Energy.</p>
+          </div>
+          <div class="demo-stage">
+            <div class="rp" id="wl" data-app="wasel" role="group" aria-label="Interactive Wasel demo phone"><div class="rp-notch"></div><div class="rp-screen" id="wl-screen"></div></div>
+          </div>
+        </div>
+        <noscript><p class="notice">The live demo needs JavaScript. Everything else on this page works without it.</p></noscript>
+      </div>
+    </section>
+
+    <section class="wrap sec manifesto">
+      <span class="node" aria-hidden="true"></span>
+      <p class="statement reveal">Your phone already has a radio. <em>Why wait for a tower?</em></p>
+      <div class="stat-row">
+        <div class="stat"><b>0</b><span>signal or accounts needed</span></div>
+        <div class="stat"><b>E2E</b><span>direct messages encrypted on your phone</span></div>
+        <div class="stat"><b>20</b><span>languages, including Arabic</span></div>
+        <div class="stat"><b>8.0+</b><span>Android</span></div>
+      </div>
+    </section>
 
 
     <section class="sec" id="how">
@@ -137,11 +190,11 @@
         <span class="node" aria-hidden="true"></span>
         <div class="sec-head">
           <span class="kicker reveal">Get Wasel</span>
-          <h2 class="reveal d1">Coming to <em>Google Play.</em></h2>
-          <p class="reveal d2">Wasel is for Android 8.0+ and for people aged 16 and over. The Play Store listing is being prepared; the button below will go live when it is published.</p>
+          <h2 class="reveal d1">Get it on <em>Google Play.</em></h2>
+          <p class="reveal d2">Wasel is for Android 8.0+ and for people aged 16 and over. Install it from the Play Store listing. No account, no sign-up, no internet needed once it's on your phone.</p>
         </div>
         <div class="btn-row reveal">
-          <a class="btn btn-solid" href="#get" aria-disabled="true" tabindex="-1">Google Play: coming soon</a>
+          <a class="btn btn-solid" href="https://play.google.com/store/apps/details?id=khatt.app.wasel" rel="noopener">Get it on Google Play <span aria-hidden="true">→</span></a>
           <a class="btn btn-line" href="/wasel/privacy/">Privacy policy</a>
           <a class="btn btn-line" href="/wasel/child-safety/">Child safety</a>
         </div>
@@ -193,6 +246,8 @@
     </div>
   </footer>
 
-  <script src="/assets/js/main.js?v=6" defer></script>
+  <script src="/assets/js/demo-kit.js?v=1" defer></script>
+  <script src="/assets/js/wasel-demo.js?v=1" defer></script>
+  <script src="/assets/js/main.js?v=7" defer></script>
 </body>
 </html>

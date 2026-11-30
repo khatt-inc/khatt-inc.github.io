@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rasid (رصيد) — Sovereign Personal Ledger for Egypt | Khatt</title>
+  <title>Rasid (رصيد) — The private money tracker for Egypt | Khatt</title>
   <meta name="description" content="Rasid is a private, offline personal finance tracker for Android built specifically for Egypt. On-device bank SMS parsing, an encrypted local ledger, zero cloud telemetry.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="theme-color" content="#f5f0e4" media="(prefers-color-scheme: light)">
@@ -21,8 +21,9 @@
   <link rel="preload" href="/assets/fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ArefRuqaa-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/Figtree.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=7">
+  <link rel="stylesheet" href="/assets/css/style.css?v=1796047500">
   <script src="/assets/js/theme.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Rasid","alternateName":"رصيد","applicationCategory":"FinanceApplication","operatingSystem":"Android 8.0+","url":"https://khatt-inc.github.io/rasid/","publisher":{"@type":"Organization","name":"Khatt Inc.","url":"https://khatt-inc.github.io/"}}</script>
 </head>
 <body data-product="rasid">
   <a class="skip" href="#main">Skip to content</a>
@@ -51,7 +52,7 @@
           <img class="logo-mark" src="/assets/img/rasid/logo.png" alt="Rasid app icon" width="72" height="72">
           <span class="kicker">Private money tracker · Android</span>
           <h1>Rasid <span class="ar" lang="ar" dir="rtl">رصيد</span></h1>
-          <p class="lead">All your money in one calm place. A private personal finance tracker built for Egypt: cash, bank accounts and e-wallets in one ledger, with bank and wallet SMS read and parsed on your phone and nothing sent anywhere.</p>
+          <p class="lead">Every pound, one calm place. Cash, bank accounts and e-wallets in a single ledger, with your bank and wallet SMS read and sorted on your phone. Nothing is uploaded. Nothing is sold. Nobody is watching.</p>
           <ul class="tags">
             <li>100% on-device</li>
             <li>Encrypted on your phone</li>
@@ -60,7 +61,7 @@
           </ul>
           <div class="btn-row">
             <a class="btn btn-solid" href="#download">Download APK (v1.0.0) <span aria-hidden="true">↓</span></a>
-            <a class="btn btn-line" href="/rasid/privacy/">Read the privacy policy</a>
+            <a class="btn btn-line" href="#try">Try it live <span aria-hidden="true">↓</span></a>
           </div>
         </div>
         <div class="p-media">
@@ -70,11 +71,54 @@
       </div>
     </section>
 
+    <div class="marquee" role="group" aria-label="Banks and wallets Rasid understands: CIB, NBE, Banque Misr, QNB, Vodafone Cash, InstaPay, and cash">
+      <div class="marquee-track">
+        <div class="marquee-set"><span>CIB</span><span>NBE</span><span>Banque Misr</span><span>QNB</span><span>Vodafone Cash</span><span>InstaPay</span><span>Cash</span><span lang="ar" dir="rtl" class="ar">رصيد</span></div>
+        <div class="marquee-set" aria-hidden="true"><span>CIB</span><span>NBE</span><span>Banque Misr</span><span>QNB</span><span>Vodafone Cash</span><span>InstaPay</span><span>Cash</span><span lang="ar" dir="rtl" class="ar">رصيد</span></div>
+      </div>
+    </div>
+
     <div class="trail">
       <div class="spine" aria-hidden="true"><svg viewBox="0 0 2 1000" preserveAspectRatio="none" width="100%" height="100%" fill="none" stroke-width="2"><path class="spine-track" d="M1 0V1000" vector-effect="non-scaling-stroke"/><path class="spine-fill" d="M1 0V1000" pathLength="1" vector-effect="non-scaling-stroke" stroke-dasharray="1" stroke-dashoffset="1"/></svg><span class="pen"></span></div>
 
+    <section class="sec" id="try">
+      <div class="wrap">
+        <span class="node" aria-hidden="true"></span>
+        <div class="sec-head">
+          <span class="kicker reveal">Try it live</span>
+          <h2 class="reveal d1">Don't read about it. <em>Use it.</em></h2>
+          <p class="reveal d2">This is a working copy of Rasid running in your browser on made-up data. Tap the phone like it's yours, or pick a story and watch it happen.</p>
+        </div>
+        <div class="demo">
+          <div class="demo-side">
+            <ol class="sc-list">
+              <li><button class="sc" type="button" data-sc="sms"><span class="sc-n">01</span><span><b>A bank text arrives</b><small>Read · review · approve</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="add"><span class="sc-n">02</span><span><b>Add a spend in three taps</b><small>Quick add</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="xfer"><span class="sc-n">03</span><span><b>Move money between accounts</b><small>Totals never change</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="refund"><span class="sc-n">04</span><span><b>Got a refund back</b><small>Linked, never counted as income</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="rec"><span class="sc-n">05</span><span><b>Balance doesn't match?</b><small>Reconcile with one adjustment</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="rep"><span class="sc-n">06</span><span><b>See where it all went</b><small>Reports in plain words</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="ar"><span class="sc-n">07</span><span><b>Switch to Arabic</b><small>Right-to-left · Eastern digits</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="lock"><span class="sc-n">08</span><span><b>Hide balances &amp; lock</b><small>PIN · privacy at a glance</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+            </ol>
+            <div class="demo-cap" id="demo-cap" aria-live="polite"><span class="cap-step" id="demo-cap-step"></span><p id="demo-cap-text">Pick a story, or just start tapping the phone.</p></div>
+            <div class="btn-row">
+              <button class="btn btn-solid" type="button" id="demo-sms">Simulate a bank SMS</button>
+              <button class="btn btn-line" type="button" id="demo-reset">Reset data</button>
+            </div>
+            <p class="demo-note">Synthetic data only. Nothing you do here is stored or sent anywhere, which is exactly how the real app works too. Demo PIN: 1234.</p>
+          </div>
+          <div class="demo-stage">
+            <div class="rp" id="rp" role="group" aria-label="Interactive Rasid demo phone"><div class="rp-notch"></div><div class="rp-screen" id="rp-screen"></div></div>
+          </div>
+        </div>
+        <noscript><p class="notice">The live demo needs JavaScript. Everything else on this page works without it.</p></noscript>
+      </div>
+    </section>
 
-    <section class="wrap">
+    <section class="wrap sec manifesto">
+      <span class="node" aria-hidden="true"></span>
+      <p class="statement reveal">Your bank already texts you every transaction. <em>Why hand them to someone else to read?</em></p>
       <div class="stat-row">
         <div class="stat"><b>7</b><span>ledger rules enforced on every write</span></div>
         <div class="stat"><b>Encrypted</b><span>ledger stored only on your phone</span></div>
@@ -99,7 +143,24 @@
       </div>
     </section>
 
-    <section class="sec alt" id="features">
+    <section class="sec alt" id="screens">
+      <div class="wrap">
+        <span class="node" aria-hidden="true"></span>
+        <div class="sec-head">
+          <span class="kicker reveal">The real app</span>
+          <h2 class="reveal d1">Calm by design. <em>Fast by habit.</em></h2>
+          <p class="reveal d2">Screenshots from the Android build: accounts you can read at a glance, a quick-add sheet, and a detail view for everything you might need to fix later.</p>
+        </div>
+        <div class="shots">
+          <figure class="reveal"><div class="phone"><img src="/assets/img/rasid/app-accounts.webp" width="570" height="1131" alt="Rasid accounts screen with cash, CIB, Vodafone Cash and InstaPay balances" loading="lazy"></div><figcaption><b>Every account, one view</b>Cash, banks and wallets side by side.</figcaption></figure>
+          <figure class="reveal d1"><div class="phone"><img src="/assets/img/rasid/app-quick-add.webp" width="570" height="1131" alt="Rasid quick add sheet with category chips and a number pad" loading="lazy"></div><figcaption><b>Quick add</b>Category chips and a number pad.</figcaption></figure>
+          <figure class="reveal d2"><div class="phone"><img src="/assets/img/rasid/app-detail.webp" width="570" height="1131" alt="Rasid transaction detail sheet with edit, change category, refund, fee and delete" loading="lazy"></div><figcaption><b>Fix anything</b>Edit, re-categorise, refund, add a fee, undo a delete.</figcaption></figure>
+          <figure class="reveal d3"><div class="phone"><img src="/assets/img/rasid/app-settings-ar.webp" width="570" height="1131" alt="Rasid settings in Arabic: language, digit style and theme" loading="lazy"></div><figcaption><b>Arabic first</b>Right-to-left, with your choice of digits and theme.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="features">
       <div class="wrap">
         <span class="node" aria-hidden="true"></span>
         <div class="sec-head">
@@ -118,7 +179,32 @@
       </div>
     </section>
 
-    <section class="sec" id="invariants">
+    <section class="sec alt" id="privacy">
+      <div class="wrap">
+        <span class="node" aria-hidden="true"></span>
+        <div class="sec-head">
+          <span class="kicker reveal">Privacy, structurally</span>
+          <h2 class="reveal d1">Not a promise. <em>A missing permission.</em></h2>
+          <p class="reveal d2">Most finance apps ask you to trust their servers. Rasid asks for no internet access at all, so there is nowhere for your data to go.</p>
+        </div>
+        <div class="vs-wrap reveal">
+          <table class="vs">
+            <thead><tr><th scope="col"></th><th scope="col">Typical cloud-linked tracker</th><th scope="col">Rasid</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Where your data lives</th><td>On the company's servers</td><td>Only on your phone, encrypted</td></tr>
+              <tr><th scope="row">Internet permission</th><td>Required to work</td><td>Not requested</td></tr>
+              <tr><th scope="row">Sign-up</th><td>Account, email or phone login</td><td>No account</td></tr>
+              <tr><th scope="row">Bank messages</th><td>Often processed off-device</td><td>Parsed on-device, never uploaded</td></tr>
+              <tr><th scope="row">Analytics &amp; crash SDKs</th><td>Commonly included</td><td>None</td></tr>
+              <tr><th scope="row">Switching phones</th><td>Sign in on the new one</td><td>Passphrase-protected <code>.rasid</code> file</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="btn-row reveal"><a class="btn btn-line" href="/rasid/privacy/">Read the full privacy policy <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <section class="sec alt" id="invariants">
       <div class="wrap">
         <span class="node" aria-hidden="true"></span>
         <div class="split top">
@@ -140,7 +226,25 @@
       </div>
     </section>
 
-    <section class="sec alt">
+    <section class="sec" id="exact">
+      <div class="wrap">
+        <span class="node" aria-hidden="true"></span>
+        <div class="split top">
+          <div class="reveal">
+            <span class="kicker">Exact to the piastre</span>
+            <h2>Money is <em>whole numbers.</em></h2>
+            <p>Computers that store money as decimals drift by tiny fractions that add up. Rasid never does: every amount is an integer count of piastres (قروش), so totals match to the last piastre, every time.</p>
+          </div>
+          <div class="math reveal d1">
+            <div class="math-row bad"><span>Floating point</span><b>0.1 + 0.2 = 0.30000000000000004</b></div>
+            <div class="math-row good"><span>Rasid, in piastres</span><b>10 + 20 = 30</b></div>
+            <div class="math-row good"><span>How 100.50 EGP is stored</span><b>10050</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec alt" id="egypt">
       <div class="wrap">
         <span class="node" aria-hidden="true"></span>
         <div class="split">
@@ -152,7 +256,44 @@
             <span class="kicker">Made for Egypt</span>
             <h2>Arabic first, <em>English ready.</em></h2>
             <p>Switch between Arabic (right-to-left) and English, choose Western or Eastern Arabic digits, and pick a light, dark or system theme. Every transaction has a detail sheet to edit, re-categorise, record a refund, add a fee, or delete with undo.</p>
+            <ul class="chips"><li>Arabic RTL</li><li>English</li><li>Western digits</li><li>Eastern Arabic digits</li><li>Light · Dark · System</li></ul>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="why">
+      <div class="wrap">
+        <span class="node" aria-hidden="true"></span>
+        <div class="sec-head">
+          <span class="kicker reveal">Why Rasid</span>
+          <h2 class="reveal d1">Three things we <em>refuse to trade.</em></h2>
+        </div>
+        <div class="rows">
+          <div class="row reveal"><span class="n">01</span><h3>Your data stays yours</h3><p>No account, no servers, no analytics. The ledger lives on your phone and nowhere else.</p></div>
+          <div class="row reveal d1"><span class="n">02</span><h3>The numbers are right</h3><p>Seven ledger rules checked on every write, integer piastres, and balances that are always derived, never typed.</p></div>
+          <div class="row reveal d2"><span class="n">03</span><h3>It feels calm</h3><p>You approve what counts. Low-confidence messages wait. Deletes can be undone. Nothing shouts at you.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec alt" id="faq">
+      <div class="wrap">
+        <span class="node" aria-hidden="true"></span>
+        <div class="sec-head">
+          <span class="kicker reveal">Questions</span>
+          <h2 class="reveal d1">Good things <em>to ask.</em></h2>
+        </div>
+        <div class="faq reveal">
+          <details><summary>Do I need an account?</summary><p>No. There is nothing to sign up for. Install Rasid and start tracking.</p></details>
+          <details><summary>Does Rasid send my bank messages anywhere?</summary><p>No. Messages are read and parsed on your phone, and Rasid does not request internet permission, so there is no way for them to leave it.</p></details>
+          <details><summary>Do I have to allow SMS access?</summary><p>Only if you turn on message reading. Rasid asks for that permission when you enable the feature, and you can change it later in Settings. You can always add transactions yourself with quick add.</p></details>
+          <details><summary>Which banks and wallets does it understand?</summary><p>CIB, NBE, Banque Misr, QNB, Vodafone Cash and InstaPay messages, including those that use Arabic-Indic digits. You can track cash too.</p></details>
+          <details><summary>What if a message is parsed wrong?</summary><p>Nothing reaches your ledger until you approve it, and low-confidence messages always wait for your review. You can edit the merchant, amount, category and account first.</p></details>
+          <details><summary>How do I move to a new phone?</summary><p>Export a <code>.rasid</code> archive protected with your own passphrase, then restore it on the new phone. CSV export is available as well.</p></details>
+          <details><summary>Can I trust a balance that wasn't typed in?</summary><p>Yes, that is the point. Balances are derived from your records. If reality differs, enter the real balance and Rasid records a single adjustment for the difference.</p></details>
+          <details><summary>Which Android versions are supported?</summary><p>Android 8.0 (API 26) and up.</p></details>
+          <details><summary>Why is it an APK and not on a store?</summary><p>Rasid is distributed directly from this page, so you don't need a Google Play account or any cloud sign-in. Check the SHA-256 shown on this page against your download before installing.</p></details>
         </div>
       </div>
     </section>
@@ -160,10 +301,10 @@
     <section class="sec" id="download">
       <div class="wrap">
         <span class="node" aria-hidden="true"></span>
-        <div class="sec-head">
+        <div class="sec-head closer">
           <span class="kicker reveal">Direct distribution</span>
-          <h2 class="reveal d1">Download Rasid <em>for Android.</em></h2>
-          <p class="reveal d2">No Google Play account or cloud sign-in required.</p>
+          <h2 class="reveal d1">Your money. Your phone. <em>Nobody else.</em></h2>
+          <p class="reveal d2">Download Rasid for Android. No Google Play account or cloud sign-in required.</p>
         </div>
         <div class="download-card reveal d1">
           <div>
@@ -227,6 +368,7 @@
     </div>
   </footer>
 
-  <script src="/assets/js/main.js?v=6" defer></script>
+  <script src="/assets/js/main.js?v=7" defer></script>
+  <script src="/assets/js/rasid-demo.js?v=2" defer></script>
 </body>
 </html>

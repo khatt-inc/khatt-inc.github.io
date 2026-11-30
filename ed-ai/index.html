@@ -21,7 +21,7 @@
   <link rel="preload" href="/assets/fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ArefRuqaa-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/Figtree.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=7">
+  <link rel="stylesheet" href="/assets/css/style.css?v=1796047500">
   <script src="/assets/js/theme.js"></script>
 </head>
 <body data-product="edai">
@@ -59,8 +59,8 @@
             <li>Built for Egypt</li>
           </ul>
           <div class="btn-row">
-            <a class="btn btn-solid" href="#pilot">Request pilot access <span aria-hidden="true">→</span></a>
-            <a class="btn btn-line" href="/ed-ai/privacy/">Privacy policy</a>
+            <a class="btn btn-solid" href="#try">Try it live <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-line" href="#pilot">Request pilot access</a>
           </div>
         </div>
         <div class="p-media">
@@ -72,8 +72,50 @@
       </div>
     </section>
 
+    <div class="marquee" role="group" aria-label="Khatt ED-AI at a glance: teachers, students, parents, PDF lessons, teacher-approved quizzes, cited answers, and Vodafone Cash, InstaPay, Fawry and cash payments">
+      <div class="marquee-track">
+        <div class="marquee-set"><span>Teachers</span><span>Students</span><span>Parents</span><span>PDF lessons</span><span>Teacher-approved quizzes</span><span>Cited answers</span><span>Vodafone Cash</span><span>InstaPay</span><span>Fawry</span><span>Cash</span><span lang="ar" dir="rtl" class="ar">خط للتعليم الذكي</span></div>
+        <div class="marquee-set" aria-hidden="true"><span>Teachers</span><span>Students</span><span>Parents</span><span>PDF lessons</span><span>Teacher-approved quizzes</span><span>Cited answers</span><span>Vodafone Cash</span><span>InstaPay</span><span>Fawry</span><span>Cash</span><span lang="ar" dir="rtl" class="ar">خط للتعليم الذكي</span></div>
+      </div>
+    </div>
+
     <div class="trail">
       <div class="spine" aria-hidden="true"><svg viewBox="0 0 2 1000" preserveAspectRatio="none" width="100%" height="100%" fill="none" stroke-width="2"><path class="spine-track" d="M1 0V1000" vector-effect="non-scaling-stroke"/><path class="spine-fill" d="M1 0V1000" pathLength="1" vector-effect="non-scaling-stroke" stroke-dasharray="1" stroke-dashoffset="1"/></svg><span class="pen"></span></div>
+
+    <section class="sec" id="try">
+      <div class="wrap">
+        <span class="node" aria-hidden="true"></span>
+        <div class="sec-head">
+          <span class="kicker reveal">Try it live</span>
+          <h2 class="reveal d1">Don't read about it. <em>Use it.</em></h2>
+          <p class="reveal d2">This is a working walkthrough of Khatt ED-AI running in your browser on made-up data. Switch between teacher, student and parent, or pick a story and watch one action travel across roles.</p>
+        </div>
+        <div class="demo demo-wide">
+          <div class="demo-side">
+            <ol class="sc-list">
+              <li><button class="sc" type="button" data-sc="up"><span class="sc-n">01</span><span><b>From lesson file to draft quiz</b><small>PDF in, drafts out</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="rev"><span class="sc-n">02</span><span><b>Review, edit, approve, publish</b><small>The teacher stays in charge</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="ask"><span class="sc-n">03</span><span><b>Ask the Study Room</b><small>Answers cite page and excerpt</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="quiz"><span class="sc-n">04</span><span><b>Take the quiz, see results</b><small>Student to teacher</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="pay"><span class="sc-n">05</span><span><b>Pay a fee, confirm it</b><small>Parent to teacher</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+              <li><button class="sc" type="button" data-sc="ar"><span class="sc-n">06</span><span><b>Switch to Arabic</b><small>Right-to-left</small></span><span class="sc-go" aria-hidden="true">→</span></button></li>
+            </ol>
+            <div class="demo-cap" id="demo-cap" aria-live="polite"><span class="cap-step" id="demo-cap-step"></span><p id="demo-cap-text">Pick a story, or just start clicking around.</p></div>
+            <div class="btn-row">
+              <button class="btn btn-line" type="button" id="demo-reset">Reset data</button>
+            </div>
+            <p class="demo-note">Synthetic teacher, student, lesson and invoice only. Draft questions and study-room answers in this demo are scripted, not generated live, and nothing you do here is stored or sent anywhere. The pilot product is in active development and may change.</p>
+          </div>
+          <div class="demo-stage">
+            <div class="ed" id="ed" data-app="edai" role="group" aria-label="Interactive Khatt ED-AI demo">
+              <div class="ed-bar"><i></i><i></i><i></i><span class="ed-url" id="ed-url">edai.khatt.app/dashboard/teacher</span></div>
+              <div class="ed-screen" id="ed-screen"></div>
+            </div>
+          </div>
+        </div>
+        <noscript><p class="notice">The live demo needs JavaScript. Everything else on this page works without it.</p></noscript>
+      </div>
+    </section>
 
 
     <section class="wrap">
@@ -233,6 +275,8 @@
     </div>
   </footer>
 
-  <script src="/assets/js/main.js?v=6" defer></script>
+  <script src="/assets/js/demo-kit.js?v=1" defer></script>
+  <script src="/assets/js/ed-ai-demo.js?v=1" defer></script>
+  <script src="/assets/js/main.js?v=7" defer></script>
 </body>
 </html>

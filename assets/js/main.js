@@ -124,7 +124,7 @@
 
   // ── The Line: figures and the hero swash draw themselves once in view
   // (SVG is driven by attributes and classes only, so the strict CSP holds)
-  var figs = document.querySelectorAll(".fig");
+  var figs = document.querySelectorAll(".fig, .donut, .trend");
   var swash = document.querySelector(".swash");
   if (swash) swash.classList.add("drawn");
   if ("IntersectionObserver" in window && !reduce) {

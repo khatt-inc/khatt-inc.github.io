@@ -10,7 +10,7 @@ Khatt is a Cairo software studio building honest, privacy-first products: offlin
 - **`/wasel/`** — **Wasel (وصل)**: offline mesh messenger for Android (Bluetooth Low Energy mesh, end-to-end encrypted).
 - **`/wasel/privacy/`** — Wasel privacy policy. *Registered in Google Play Console and linked inside the app: keep this URL stable.*
 - **`/wasel/child-safety/`** — Wasel child safety standards. *Also registered with Google Play: keep stable.*
-- **`/rasid/`** — **Rasid (رصيد)**: private money tracker for Egypt on Android, with the direct APK download (`downloads/rasid-release.apk`, SHA-256 shown on the page).
+- **`/rasid/`** — **Rasid (رصيد)**: private money tracker for Egypt on Android, with a live, tappable in-browser demo of the app (`assets/js/rasid-demo.js`, synthetic data, no storage, no network, CSP-safe) and the direct APK download (`downloads/rasid-release.apk`, SHA-256 shown on the page).
 - **`/rasid/privacy/`** — Rasid privacy policy.
 - **`/ed-ai/`** — **Khatt ED-AI (خط للتعليم الذكي)**: AI-native workspace for teachers, students and parents in Egypt (pilot stage).
 - **`/ed-ai/privacy/`** — Khatt ED-AI pilot privacy policy.
