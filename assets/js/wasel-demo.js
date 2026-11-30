@@ -4,6 +4,36 @@
   var K = window.DemoKit, scr = document.getElementById("wl-screen");
   if (!K || !scr) return;
   var el = K.el, put = K.put, btn = K.btn, svg = K.svg;
+  var PAGE_AR = K.pageAr, OTHER = PAGE_AR ? "en" : "ar";
+  K.ar({
+    "Mom is out of Bluetooth range. No signal anywhere. Open her chat.": "ماما خارج نطاق البلوتوث. ولا توجد إشارة في أي مكان. افتح محادثتها.",
+    "Her phone is far away, so notes will wait. Send a quick one.": "هاتفها بعيد، فالرسائل ستنتظر. أرسل رسالة سريعة.",
+    "It's sealed on your phone, then handed to nearby phones that carry it onward. They can't read it.": "تُختم على هاتفك أولاً، ثم تُسلَّم إلى هواتف قريبة تحملها إلى الأمام. ولا تستطيع قراءتها.",
+    "Hop by hop, through two other people's phones...": "قفزة بعد قفزة، عبر هاتفين لشخصين آخرين...",
+    "Delivered, with a reply that came back the same way.": "وصلت الرسالة، وعاد الرد بالطريق نفسه.",
+    "Voice notes work the same way. Tap the mic to record.": "الرسائل الصوتية تعمل بالطريقة نفسها. المس الميكروفون لتسجّل.",
+    "Recording...": "جارٍ التسجيل...",
+    "Sent as an encrypted voice note, only to Sara.": "أُرسلت كرسالة صوتية مشفّرة إلى سارة وحدها.",
+    "Add a friend in person. Tap Add friend.": "أضف صديقاً وجهاً لوجه. المس «إضافة صديق».",
+    "You show your code or scan theirs. The code also protects you from impostors.": "تعرض رمزك أو تمسح رمزه. والرمز يحميك أيضاً من الانتحال.",
+    "Scanning...": "جارٍ المسح...",
+    "Youssef is now in your circle, verified face to face.": "أصبح يوسف في دائرتك، وتم التحقق منه وجهاً لوجه.",
+    "One big button: let the people you trust know you're okay.": "زر واحد كبير: دع من تثق بهم يعرفون أنك بخير.",
+    "One note goes to your contacts. Mom's copy hops through other phones. Replies show up under Heard from.": "تذهب رسالة واحدة إلى جهات اتصالك. ونسخة ماما تقفز عبر هواتف أخرى. وتظهر الردود تحت «وصلني من».",
+    "Your phone helps others too: it's carrying 3 sealed notes right now.": "هاتفك يساعد غيرك أيضاً: يحمل الآن 3 رسائل مختومة.",
+    "Another phone walks by. Your phone picks up one more envelope and passes it on. You can't read it, and neither can anyone relaying it.": "يمرّ هاتف آخر. فيلتقط هاتفك مظروفاً إضافياً ويمرّره. لا تستطيع قراءته، ولا يستطيع أي حامل له قراءته.",
+    "Stealth mode lets you receive messages without showing your device to others.": "وضع التخفي يتيح لك استقبال الرسائل دون إظهار جهازك للآخرين.",
+    "Your phone is hidden. The nearby count drops to Hidden.": "هاتفك مخفي. ويتحول عدّاد القريبين إلى «مخفي».",
+    "The whole app flips right to left.": "التطبيق كله يتحوّل من اليمين إلى اليسار.",
+    "One hold-to-confirm action wipes keys, chats and contacts from the phone.": "إجراء واحد بالضغط المطوّل يمسح المفاتيح والمحادثات وجهات الاتصال من الهاتف.",
+    "Holding...": "استمر بالضغط...",
+    "Gone. Nothing is left on this phone.": "تم المسح. لم يبق شيء على هذا الهاتف.",
+    "A phone walked by and your phone carried one sealed envelope for it.": "مرّ هاتف قريب وحمل هاتفك له مظروفاً مختوماً.",
+    "Wasel comes in 20 languages. Switch to Arabic.": "وصل يأتي بعشرين لغة. بدّل إلى العربية.",
+    "Wasel comes in 20 languages. Switch to English.": "وصل يأتي بعشرين لغة. بدّل إلى الإنجليزية.",
+    "The whole app flips left to right.": "التطبيق كله يتحوّل من اليسار إلى اليمين.",
+    "Your turn. The phone is live: tap anything, or pick another story.": "دورك الآن. الهاتف يعمل فعلاً: المس أي شيء أو اختر قصة أخرى."
+  });
   var root = scr.closest(".rp");
 
   // ── strings ─────────────────────────────────────────────
@@ -58,7 +88,7 @@
 
   function fresh() {
     return {
-      lang: "en", tab: "chats", chat: null, sheet: null, toast: null,
+      lang: PAGE_AR ? "ar" : "en", tab: "chats", chat: null, sheet: null, toast: null,
       friends: ["sara", "mom"], near: { sara: true, mom: false, youssef: true },
       msgs: {
         sara: [{ f: "them", text: "Great, I'm at the gate", ar: "رائع، أنا عند البوابة", t: "now" }],
@@ -384,10 +414,10 @@
     ] },
     ar: { steps: [
       ["do", function () { reset(); S.tab = "me"; render(); }, 300],
-      ["say", "Wasel comes in 20 languages. Switch to Arabic.", 1500],
-      ["tap", '[data-t="lang-ar"]'],
+      ["say", PAGE_AR ? "Wasel comes in 20 languages. Switch to English." : "Wasel comes in 20 languages. Switch to Arabic.", 1500],
+      ["tap", '[data-t="lang-' + OTHER + '"]'],
       ["do", function () { S.tab = "chats"; render(); }, 300],
-      ["say", "The whole app flips right to left.", 2600]
+      ["say", PAGE_AR ? "The whole app flips left to right." : "The whole app flips right to left.", 2600]
     ] },
     fresh: { steps: [
       ["do", function () { reset(); S.tab = "me"; render(); }, 300],

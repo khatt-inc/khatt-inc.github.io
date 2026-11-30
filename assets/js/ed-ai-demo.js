@@ -5,6 +5,29 @@
   var K = window.DemoKit, scr = document.getElementById("ed-screen");
   if (!K || !scr) return;
   var el = K.el, put = K.put, btn = K.btn, svg = K.svg;
+  var PAGE_AR = K.pageAr, OTHER = PAGE_AR ? "en" : "ar";
+  K.ar({
+    "A teacher opens Today. Lesson files go in as PDFs.": "يفتح المعلم صفحة «اليوم». وتدخل ملفات الدروس بصيغة PDF.",
+    "The source is read and draft multiple-choice questions are written from it.": "يُقرأ المصدر وتُكتب منه أسئلة اختيار من متعدد كمسودات.",
+    "Drafts, not final: each one cites the page it came from, and nothing reaches students yet.": "مسودات لا نهائية: كل سؤال يذكر الصفحة التي جاء منها، ولا شيء يصل إلى الطلاب بعد.",
+    "You stay in charge. Review each draft: edit, approve or reject.": "تبقى أنت المسؤول. راجع كل مسودة: عدّل أو اعتمد أو ارفض.",
+    "Question 3 isn't what you want to ask. Reject it.": "السؤال 3 ليس ما تريد طرحه. ارفضه.",
+    "Published: only the two approved questions are live for students.": "تم النشر: السؤالان المعتمدان فقط متاحان للطلاب.",
+    "A student opens the Study Room for an enrolled course.": "يفتح الطالب غرفة المذاكرة لمقرر مسجّل فيه.",
+    "The answer comes with the page and the exact excerpt, so the student can check it for themselves.": "تأتي الإجابة مع رقم الصفحة والمقتطف الدقيق، فيتحقق الطالب بنفسه.",
+    "When the teacher publishes, students take the quiz.": "عندما ينشر المعلم، يحلّ الطلاب الاختبار.",
+    "Results show right away, with the right answers marked.": "تظهر النتيجة فوراً مع تمييز الإجابات الصحيحة.",
+    "The teacher sees who needs attention: one student scored 1 of 2.": "يرى المعلم من يحتاج إلى متابعة: طالب حصل على 1 من 2.",
+    "A parent sees the fee due, in one place instead of scattered chats.": "يرى ولي الأمر الرسوم المستحقة في مكان واحد بدل المحادثات المتفرقة.",
+    "Pick how you paid: Vodafone Cash, InstaPay, Fawry or cash.": "اختر طريقة السداد: فودافون كاش أو إنستاباي أو فوري أو نقداً.",
+    "The teacher is notified. The invoice waits for their confirmation.": "يصل الإشعار إلى المعلم. وتنتظر الفاتورة تأكيده.",
+    "Confirmed. The record is kept on the invoice.": "تم التأكيد. ويُحفظ السجل على الفاتورة.",
+    "Khatt ED-AI is built for Egypt, Arabic first. Switch the language.": "خط للتعليم الذكي مبني لمصر، بالعربية أولاً. بدّل اللغة.",
+    "Khatt ED-AI is built for Egypt, Arabic first. Switch to English.": "خط للتعليم الذكي مبني لمصر، بالعربية أولاً. بدّل إلى الإنجليزية.",
+    "The whole workspace flips to Arabic, right to left.": "مساحة العمل كلها تتحوّل إلى العربية، من اليمين لليسار.",
+    "The whole workspace flips to English, left to right.": "مساحة العمل كلها تتحوّل إلى الإنجليزية، من اليسار لليمين.",
+    "Your turn. The workspace is live: switch roles, tap anything, or pick another story.": "دورك الآن. مساحة العمل تعمل فعلاً: بدّل الأدوار أو المس أي شيء أو اختر قصة أخرى."
+  });
   var root = scr.closest(".ed"), urlEl = document.getElementById("ed-url");
 
   var TX = {
@@ -72,7 +95,7 @@
   function clearAll() { timers.forEach(clearTimeout); timers = []; }
 
   function fresh() {
-    return { lang: "en", role: "teacher", view: { teacher: "home", student: "room", parent: "progress" }, up: "none", qs: [], pub: false,
+    return { lang: PAGE_AR ? "ar" : "en", role: "teacher", view: { teacher: "home", student: "room", parent: "progress" }, up: "none", qs: [], pub: false,
       chat: [], answers: {}, submitted: false, score: 0, inv: { st: "due", method: null }, pick: false, edit: null, toast: null };
   }
   function seedDrafts() { E.up = "drafted"; E.qs = QDATA.map(function (d, i) { return { i: i, st: "draft", edited: false, txt: null }; }); }
@@ -123,7 +146,7 @@
       el("div", "ed-grid", [
         card(T("cCourses"), T("nCourses")(E.up === "none" ? 0 : 1), T("upD"), T("go"), function () { go("review"); }, "go-courses"),
         card(T("cReview"), pending ? T("newN")(pending) : "", pending ? T("drafted") : T("noWait"), T("go"), function () { go("review"); }, "go-review"),
-        card(T("cStudents"), T("nStu")(1), "Youssef K.", T("go"), null),
+        card(T("cStudents"), T("nStu")(1), T("yousefName"), T("go"), null),
         card(T("cFees"), E.inv.st === "awaiting" ? T("awaiting") : "", "450 " + T("egp"), T("go"), function () { go("fees"); }, "go-fees")]),
       el("div", "ed-drop", [
         E.up === "none" ? [el("b", "", T("up")), el("p", "", T("upD")), btn("ed-cta", T("up"), startUpload, "upload")] : null,
@@ -301,9 +324,9 @@
     ] },
     ar: { steps: [
       ["do", function () { reset(); }, 300],
-      ["say", "Khatt ED-AI is built for Egypt, Arabic first. Switch the language.", 1600],
-      ["tap", '[data-t="lang-ar"]'],
-      ["say", "The whole workspace flips to Arabic, right to left.", 2600]
+      ["say", PAGE_AR ? "Khatt ED-AI is built for Egypt, Arabic first. Switch to English." : "Khatt ED-AI is built for Egypt, Arabic first. Switch the language.", 1600],
+      ["tap", '[data-t="lang-' + OTHER + '"]'],
+      ["say", PAGE_AR ? "The whole workspace flips to English, left to right." : "The whole workspace flips to Arabic, right to left.", 2600]
     ] }
   };
 

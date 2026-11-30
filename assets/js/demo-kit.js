@@ -3,6 +3,14 @@
 (function () {
   "use strict";
   var NS = "http://www.w3.org/2000/svg";
+  var PAGE_AR = document.documentElement.lang === "ar";
+  var AR = {
+    "Your turn. It's live: tap anything, or pick another story.": "دورك الآن. كل شيء يعمل فعلاً: المس أي شيء أو اختر قصة أخرى.",
+    "You're in control. Everything works.": "أنت المتحكّم الآن. كل شيء يعمل.",
+    "Reset to the starting data.": "عادت البيانات إلى وضعها الأول."
+  };
+  function ar(map) { for (var k in map) AR[k] = map[k]; }
+  function tr(t) { return PAGE_AR && AR[t] ? AR[t] : t; }
 
   function put(e, k) {
     if (Array.isArray(k)) k.forEach(function (x) { put(e, x); });
@@ -48,7 +56,7 @@
     var IDLE = cfg.idle || "Your turn. It's live: tap anything, or pick another story.";
 
     function sleep(ms, id) { return new Promise(function (res, rej) { setTimeout(function () { id === runId ? res() : rej("stop"); }, ms); }); }
-    function say(t, n, total) { if (capText) capText.textContent = t; if (capStep) capStep.textContent = total ? n + " / " + total : ""; if (capEl) capEl.classList.add("on"); }
+    function say(t, n, total) { t = tr(t); if (capText) capText.textContent = t; if (capStep) capStep.textContent = total ? n + " / " + total : ""; if (capEl) capEl.classList.add("on"); }
     function hide() { cursor.classList.remove("on", "press"); }
     function mark(key) { scBtns.forEach(function (b) { var on = b.getAttribute("data-sc") === key; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); }); }
     function stop(msg) { runId++; running = false; hide(); mark(null); if (msg) say(msg, 0, 0); }
@@ -99,5 +107,5 @@
     return { play: play, stop: stop, say: say, cursor: cursor, isRunning: function () { return running; } };
   }
 
-  window.DemoKit = { el: el, put: put, btn: btn, svg: svg, runner: runner };
+  window.DemoKit = { el: el, put: put, btn: btn, svg: svg, runner: runner, ar: ar, tr: tr, pageAr: PAGE_AR };
 })();

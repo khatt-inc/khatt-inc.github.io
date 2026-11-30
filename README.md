@@ -15,6 +15,16 @@ Khatt is a Cairo software studio building honest, privacy-first products: offlin
 - **`/ed-ai/`** — **Khatt ED-AI (خط للتعليم الذكي)**: AI-native workspace for teachers, students and parents in Egypt (pilot stage).
 - **`/ed-ai/privacy/`** — Khatt ED-AI pilot privacy policy.
 
+## Arabic (`/ar/`)
+
+Every page has an Arabic twin under `/ar/` (`/ar/`, `/ar/wasel/`, `/ar/rasid/`, `/ar/ed-ai/` and the four policy pages), right-to-left, linked from a language switch in the header (`.lang-sw`) and via `hreflang` alternates and the sitemap. The Arabic files are **generated** from the English ones:
+
+```
+python3 scripts/i18n-ar/build_ar.py all        # or: home rasid wasel ed-ai legal
+```
+
+Each page has exact English → Arabic pairs (`scripts/i18n-ar/ar_*.py`; policy pages use positional lists in `legal_*.py`). The build fails and lists any pair that no longer matches, so an English edit is never silently left untranslated: update the pair, rebuild, review `git diff ar/`. Never edit `/ar/**/index.html` by hand. RTL styling is one block at the end of `style.css` (`html[dir="rtl"]`); demos read `<html lang>` to start in Arabic and use Arabic story captions (`DemoKit.ar`, `AR` map in `rasid-demo.js`). **The policy translations (`/ar/*/privacy/`, `/ar/wasel/child-safety/`) should be reviewed by a native Arabic speaker before they are relied on legally.** The English Wasel policy and child-safety URLs stay the Play-registered ones.
+
 ## Design system
 
 `assets/css/style.css` is the single stylesheet.

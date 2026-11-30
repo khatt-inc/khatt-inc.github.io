@@ -12,7 +12,8 @@
   }
   function paintThemeBtn() {
     if (!themeBtn) return;
-    themeBtn.setAttribute("aria-label", isDark() ? "Switch to light theme" : "Switch to dark theme");
+    var ar = root.lang === "ar";
+    themeBtn.setAttribute("aria-label", isDark() ? (ar ? "التبديل إلى المظهر الفاتح" : "Switch to light theme") : (ar ? "التبديل إلى المظهر الداكن" : "Switch to dark theme"));
   }
   if (themeBtn) {
     paintThemeBtn();

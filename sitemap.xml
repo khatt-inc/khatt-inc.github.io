@@ -1,11 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://khatt-inc.github.io/</loc></url>
-  <url><loc>https://khatt-inc.github.io/wasel/</loc></url>
-  <url><loc>https://khatt-inc.github.io/wasel/privacy/</loc></url>
-  <url><loc>https://khatt-inc.github.io/wasel/child-safety/</loc></url>
-  <url><loc>https://khatt-inc.github.io/rasid/</loc></url>
-  <url><loc>https://khatt-inc.github.io/rasid/privacy/</loc></url>
-  <url><loc>https://khatt-inc.github.io/ed-ai/</loc></url>
-  <url><loc>https://khatt-inc.github.io/ed-ai/privacy/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://khatt-inc.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/wasel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/wasel/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/wasel/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/ar/wasel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/wasel/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/wasel/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/wasel/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/wasel/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/wasel/privacy/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/ar/wasel/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/wasel/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/wasel/privacy/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/wasel/child-safety/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/wasel/child-safety/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/wasel/child-safety/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/ar/wasel/child-safety/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/wasel/child-safety/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/wasel/child-safety/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/rasid/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/rasid/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/rasid/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/ar/rasid/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/rasid/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/rasid/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/rasid/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/rasid/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/rasid/privacy/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/ar/rasid/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/rasid/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/rasid/privacy/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/ed-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/ed-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/ed-ai/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/ar/ed-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/ed-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/ed-ai/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/ed-ai/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/ed-ai/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/ed-ai/privacy/"/>
+  </url>
+  <url><loc>https://khatt-inc.github.io/ar/ed-ai/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khatt-inc.github.io/ed-ai/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khatt-inc.github.io/ar/ed-ai/privacy/"/>
+  </url>
 </urlset>

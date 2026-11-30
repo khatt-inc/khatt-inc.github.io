@@ -86,6 +86,37 @@
     { acc: "vcash", amt: 18000, merchant: "Example Telecom", cat: "bills", conf: 96, text: "Vodafone Cash: you paid 180.00 EGP to EXAMPLE TELECOM." }
   ];
 
+  // Arabic captions for the guided stories (the page language decides)
+  var PAGE_AR = document.documentElement.lang === "ar";
+  var AR = {
+    "It's a normal day. Rasid is on the home screen.": "يوم عادي. رصيد على الشاشة الرئيسية.",
+    "A bank message lands. Rasid reads it on the phone. It never leaves it.": "وصلت رسالة من البنك. يقرؤها رصيد على الهاتف ولا تغادره أبداً.",
+    "Merchant, amount, account and category are already filled in, with a confidence score.": "التاجر والمبلغ والحساب والفئة معبّأة مسبقاً، مع درجة ثقة.",
+    "Approved. CIB is now 48,350.00 EGP, derived from the ledger, never typed in.": "تم الاعتماد. رصيد CIB الآن 48,350.00 جنيه، مشتق من الدفتر ولم يُكتب يدوياً.",
+    "Bought a coffee with cash? Tap the amber button.": "اشتريت قهوة نقداً؟ المس الزر العنبري.",
+    "Type the amount.": "اكتب المبلغ.",
+    "Pick a category. Cash is already the account.": "اختر الفئة. الحساب هو النقد مسبقاً.",
+    "Saved. Cash dropped by 45.00 EGP, right at the top of your activity.": "تم الحفظ. انخفض النقد 45.00 جنيه، وظهرت المعاملة في أعلى نشاطك.",
+    "Total across all accounts: 60,100.00 EGP. Remember it.": "إجمالي كل الحسابات: 60,100.00 جنيه. تذكّره.",
+    "Send 500 from CIB to Vodafone Cash.": "حوّل 500 من CIB إلى فودافون كاش.",
+    "A transfer is one record. The total is still exactly 60,100.00 EGP.": "التحويل سجل واحد. والإجمالي ما زال 60,100.00 جنيه بالضبط.",
+    "Returned the market shopping? Open that transaction.": "أرجعت مشتريات السوق؟ افتح تلك المعاملة.",
+    "The refund links to the original and lowers food spending. It is not counted as income.": "يرتبط الاسترداد بالأصل ويخفض إنفاق الطعام، ولا يُحسب دخلاً.",
+    "Your wallet actually holds 3,200, not 3,250. Open Cash.": "محفظتك فيها فعلياً 3,200 لا 3,250. افتح النقد.",
+    "Type the real balance.": "اكتب الرصيد الفعلي.",
+    "One adjustment of −50.00 EGP is recorded. Reports ignore it, so your spending stays honest.": "سُجّلت تسوية واحدة بمقدار −50.00 جنيه. التقارير تتجاهلها فيبقى إنفاقك صادقاً.",
+    "Every approved transaction feeds this month's report.": "كل معاملة معتمدة تغذّي تقرير هذا الشهر.",
+    "Tap a category to focus it. Insights are written in plain words, and everything is computed on the phone.": "المس فئة لتركّز عليها. الملاحظات مكتوبة بكلمات بسيطة، وكل شيء يُحسب على الهاتف.",
+    "Open settings from the gear.": "افتح الإعدادات من الترس.",
+    "Balances are hidden for anyone looking over your shoulder.": "الأرصدة مخفية عمّن ينظر من فوق كتفك.",
+    "Locked behind a PIN (and biometrics on a real phone). Demo PIN: 1234.": "مقفل برمز PIN (وبالبصمة على الهاتف الحقيقي). الرمز التجريبي: 1234.",
+    "Unlocked. Balances stay hidden until you say so.": "تم الفتح. تبقى الأرصدة مخفية حتى تطلب إظهارها.",
+    "Your turn. The phone is live: tap anything, or pick another story.": "دورك الآن. الهاتف يعمل فعلاً: المس أي شيء أو اختر قصة أخرى.",
+    "You're in control. Everything works.": "أنت المتحكّم الآن. كل شيء يعمل.",
+    "A synthetic bank message arrived. Tap the banner to review it.": "وصلت رسالة بنك وهمية. المس الإشعار لمراجعتها."
+  };
+  function TR(t) { return PAGE_AR && AR[t] ? AR[t] : t; }
+
   // ── state ───────────────────────────────────────────────
   var S, qid, txid, poolI;
   function fresh() {
@@ -102,7 +133,7 @@
       { id: "t10", type: "in", amt: 650000, acc: "cib", title: "Salary (example)", day: 8 }
     ];
     var target = { cash: 325000, cib: 4860000, vcash: 185000, insta: 640000 };
-    S = { lang: "en", digits: "west", hide: false, tab: "home", tx: tx, start: {}, rec: {}, queue: [], sheet: null, add: null, focus: null, locked: false, pin: "", notif: null, toast: null, detail: null, accSel: null, recAmt: "" };
+    S = { lang: PAGE_AR ? "ar" : "en", digits: "west", hide: false, tab: "home", tx: tx, start: {}, rec: {}, queue: [], sheet: null, add: null, focus: null, locked: false, pin: "", notif: null, toast: null, detail: null, accSel: null, recAmt: "" };
     qid = 0; txid = 100; poolI = 0;
     ACC_ORDER.forEach(function (a) { S.start[a] = 0; });
     ACC_ORDER.forEach(function (a) { S.start[a] = target[a] - bal(a); });
@@ -209,7 +240,7 @@
     root.setAttribute("lang", S.lang);
     var keep = bodyEl.scrollTop;
     headEl.textContent = ""; bodyEl.textContent = "";
-    var title = { home: "Rasid", activity: T("activity"), accounts: T("accounts"), reports: T("reports") }[S.tab];
+    var title = { home: S.lang === "ar" ? "رصيد" : "Rasid", activity: T("activity"), accounts: T("accounts"), reports: T("reports") }[S.tab];
     put(headEl, [el("h4", "rp-title", title), el("span", "rp-grow"),
       btn("rp-hbtn", gear(), openSettings, "gear")]);
     headEl.lastChild.setAttribute("aria-label", T("settings"));
@@ -500,7 +531,7 @@
         render();
       }, "p-" + k);
     }));
-    put(lockEl, [el("b", "rp-lock-t", "Rasid"), el("p", "", T("lockT")), dots, pad, el("small", "", T("lockHint"))]);
+    put(lockEl, [el("b", "rp-lock-t", S.lang === "ar" ? "رصيد" : "Rasid"), el("p", "", T("lockT")), dots, pad, el("small", "", T("lockHint"))]);
   }
   var toastT;
   function toast(text, undo) { S.toast = { text: text, undo: undo }; clearTimeout(toastT); toastT = setTimeout(function () { S.toast = null; renderToast(); }, 4200); }
@@ -527,7 +558,7 @@
   var capEl = document.getElementById("demo-cap"), capStep = document.getElementById("demo-cap-step"), capText = document.getElementById("demo-cap-text");
   var scBtns = document.querySelectorAll("[data-sc]");
   function sleep(ms, id) { return new Promise(function (res, rej) { setTimeout(function () { id === runId ? res() : rej("stop"); }, ms); }); }
-  function say(t, n, total) { if (capText) capText.textContent = t; if (capStep) capStep.textContent = total ? n + " / " + total : ""; if (capEl) capEl.classList.add("on"); }
+  function say(t, n, total) { t = TR(t); if (capText) capText.textContent = t; if (capStep) capStep.textContent = total ? n + " / " + total : ""; if (capEl) capEl.classList.add("on"); }
   function hideCursor() { curEl.classList.remove("on", "press"); }
   async function tap(sel, id) {
     var t = scr.querySelector(sel); if (!t) return;
@@ -600,7 +631,15 @@
       ["tap", '[data-t="leg-food"]'],
       ["say", "Tap a category to focus it. Insights are written in plain words, and everything is computed on the phone.", 3200]
     ] },
-    ar: { title: "Switch to Arabic", steps: [
+    ar: { title: "Switch language", steps: PAGE_AR ? [
+      ["do", function () { reset(); }, 300],
+      ["say", "Open settings from the gear.", 1000],
+      ["tap", '[data-t="gear"]'],
+      ["tap", '[data-t="lang-en"]'],
+      ["say", "التطبيق كله يتحوّل إلى الإنجليزية، من اليسار لليمين.", 2200],
+      ["tap", '[data-t="close"]'],
+      ["say", "وتعود إلى العربية متى شئت، مع الأرقام الغربية أو الهندية العربية.", 2600]
+    ] : [
       ["do", function () { reset(); }, 300],
       ["say", "Open settings from the gear.", 1000],
       ["tap", '[data-t="gear"]'],
