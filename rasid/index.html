@@ -21,7 +21,7 @@
   <link rel="preload" href="/assets/fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ArefRuqaa-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/Figtree.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=1796047500">
+  <link rel="stylesheet" href="/assets/css/style.css?v=1796048000">
   <script src="/assets/js/theme.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Rasid","alternateName":"رصيد","applicationCategory":"FinanceApplication","operatingSystem":"Android 8.0+","url":"https://khatt-inc.github.io/rasid/","publisher":{"@type":"Organization","name":"Khatt Inc.","url":"https://khatt-inc.github.io/"}}</script>
 </head>
@@ -38,6 +38,7 @@
       </nav>
       <div class="nav-right">
         <a class="nav-cta" href="/#contact">Say hello</a>
+        <a class="lang-sw" href="/ar/rasid/" hreflang="ar" lang="ar" dir="rtl" aria-label="العربية">العربية</a>
         <button class="icon-btn" id="theme" type="button" aria-label="Switch theme"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16" /><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
         <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="m1" d="M4 9h16"/><path class="m2" d="M4 15h16"/></svg></button>
       </div>
@@ -62,6 +63,7 @@
           <div class="btn-row">
             <a class="btn btn-solid" href="#download">Download APK (v1.0.0) <span aria-hidden="true">↓</span></a>
             <a class="btn btn-line" href="#try">Try it live <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-line" href="#install">How to install</a>
           </div>
         </div>
         <div class="p-media">
@@ -293,7 +295,7 @@
           <details><summary>How do I move to a new phone?</summary><p>Export a <code>.rasid</code> archive protected with your own passphrase, then restore it on the new phone. CSV export is available as well.</p></details>
           <details><summary>Can I trust a balance that wasn't typed in?</summary><p>Yes, that is the point. Balances are derived from your records. If reality differs, enter the real balance and Rasid records a single adjustment for the difference.</p></details>
           <details><summary>Which Android versions are supported?</summary><p>Android 8.0 (API 26) and up.</p></details>
-          <details><summary>Why is it an APK and not on a store?</summary><p>Rasid is distributed directly from this page, so you don't need a Google Play account or any cloud sign-in. Check the SHA-256 shown on this page against your download before installing.</p></details>
+          <details><summary>Why is it an APK and not on a store?</summary><p>Rasid is distributed directly from this page, so you don't need a Google Play account or any cloud sign-in. Check the SHA-256 shown on this page against your download before installing. Android will ask you to confirm; the <a href="#install">install guide</a> walks you through it.</p></details>
         </div>
       </div>
     </section>
@@ -322,6 +324,59 @@
             <li><div><h3>Install and go</h3><p>Tap Install. Rasid is ready immediately, with no account to create.</p></div></li>
           </ol>
           <div class="notice"><strong>Installed outside Google Play.</strong> Compare the SHA-256 above with your download before installing. Rasid asks permission to read bank messages only if you enable that feature, and you can change it later in Settings.</div>
+        </div>
+
+        <div class="guide" id="install">
+          <div class="sec-head">
+            <span class="kicker reveal">Install guide</span>
+            <h2 class="reveal d1">Android will try to stop you. <em>Here's how to say “it's fine.”</em></h2>
+            <p class="reveal d2">Because Rasid comes straight from us and not from the Play Store, your phone gets nervous. Two bouncers stand at the door. Meet them, and get past both in about two minutes.</p>
+          </div>
+
+          <div class="why reveal">
+            <div class="say them"><b>Play Protect</b><p>“Never heard of this app. No ID, no history. Who let it in?”</p></div>
+            <div class="say us"><b>Rasid</b><p>“I'm new and I live off the Play Store. I also read bank texts on your phone and never send them anywhere.”</p></div>
+            <div class="say them"><b>Android</b><p>“Reading SMS? That's a restricted permission. I block it for any app that didn't come from a store, just in case.”</p></div>
+            <p class="why-note"><strong>So why the fuss?</strong> Google Play allows SMS access for only a few kinds of apps, and a private money tracker that reads your bank texts on the phone isn't one of them. So Rasid is installed directly. Android can't tell a careful app from a careless one, so it asks you to confirm. The bouncers are doing their job. You're just vouching for us.</p>
+          </div>
+
+          <ol class="gsteps">
+            <li class="gstep reveal">
+              <span class="gn">1</span>
+              <div class="gt"><h3>Download, then open the file</h3><p>Tap <em>Download APK</em> above, then open <code>rasid-release.apk</code> from your notifications or the Files app. If Android says your browser isn't allowed to install apps, tap <em>Settings</em> and switch on <em>Allow from this source</em>. It's one switch, for that one browser.</p></div>
+            </li>
+            <li class="gstep reveal">
+              <span class="gn">2</span>
+              <div class="gt"><h3>Bouncer #1: Play Protect</h3><p>It may say it hasn't seen this app before. The quick way: tap <em>More details</em>, then <em>Install anyway</em>. If it keeps blocking you, turn its scanner off for a minute:</p>
+                <ol class="mini">
+                  <li>Open the <strong>Play Store</strong> and tap your profile picture.</li>
+                  <li>Tap <strong>Play Protect</strong>, then the gear icon <strong>⚙</strong>.</li>
+                  <li>Switch off <strong>Scan apps with Play Protect</strong>.</li>
+                  <li>Install Rasid. Then come back and <strong>switch it on again</strong>. It protects you from every other app.</li>
+                </ol>
+              </div>
+              <figure class="gshot"><div class="phone"><img src="/assets/img/rasid/install/play-protect.webp" width="576" height="1196" alt="Android Play Protect settings with the Scan apps with Play Protect switch" loading="lazy"></div><figcaption>The switch to flip, and flip back.</figcaption></figure>
+            </li>
+            <li class="gstep reveal">
+              <span class="gn">3</span>
+              <div class="gt"><h3>Install and open Rasid</h3><p>Tap <em>Install</em>, then <em>Open</em>. You can add transactions by hand right away. Nothing else is needed to use it.</p></div>
+            </li>
+            <li class="gstep reveal">
+              <span class="gn">4</span>
+              <div class="gt"><h3>Bouncer #2: the SMS block</h3><p>Want Rasid to read bank messages? When you turn that feature on, Android may say <em>“App was denied access to SMS.”</em> That's the restricted permission from above. Close the box and allow it once:</p>
+                <ol class="mini">
+                  <li>Long-press the Rasid icon, tap <strong>App info</strong> (or go to <em>Settings → Apps → Rasid</em>).</li>
+                  <li>Tap the <strong>⋮</strong> menu in the top corner.</li>
+                  <li>Tap <strong>Allow restricted settings</strong> and confirm with your PIN or fingerprint.</li>
+                  <li>Go to <strong>Permissions → SMS → Allow</strong>, then open Rasid and enable message reading again.</li>
+                </ol>
+                <p class="gnote">Can't see the ⋮ menu? Try to enable message reading in Rasid once first. Android only shows it after the block. Menu names can differ a little between phone brands.</p>
+              </div>
+              <figure class="gshot"><div class="phone"><img src="/assets/img/rasid/install/sms-denied.webp" width="576" height="1196" alt="Android dialog saying the app was denied access to SMS, with a Learn how to allow access link" loading="lazy"></div><figcaption>The dialog to close, then fix in App info.</figcaption></figure>
+            </li>
+          </ol>
+
+          <div class="notice reveal"><strong>Still your call.</strong> Turning protection off even briefly is a real trade-off, so only do it for files you trust. Check that the SHA-256 shown above matches your download before you install, and switch Play Protect back on right after. If you'd rather not allow SMS at all, Rasid works fine with quick add.</div>
         </div>
       </div>
     </section>

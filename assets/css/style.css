@@ -1169,3 +1169,39 @@ html.theming, html.theming *, html.theming *::before, html.theming *::after {
 .phone::after { top: 24%; }
 .phone { align-self: flex-start; height: fit-content; }
 .media, .p-media, .st-media { align-items: flex-start; }
+
+/* ── Rasid install guide ── */
+.guide { margin-top: clamp(56px, 8vw, 110px); }
+.why { display: grid; gap: 14px; max-width: 46rem; margin-bottom: 48px; }
+.say { max-width: 82%; border: 2px solid var(--ink); border-radius: 18px; padding: 12px 18px; background: var(--card); position: relative; }
+.say b { font: 600 0.72rem var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.say p { margin: 4px 0 0; font: 400 1.12rem / 1.4 var(--serif); }
+.say.them { justify-self: start; border-bottom-left-radius: 4px; }
+.say.us { justify-self: end; border-bottom-right-radius: 4px; background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.say.us b { color: var(--p); filter: brightness(1.4); }
+.why-note { margin: 10px 0 0; padding: 16px 20px; border-left: 8px solid var(--p); background: var(--card); border-radius: var(--r); }
+.gsteps { list-style: none; margin: 0 0 40px; padding: 0; display: grid; gap: 28px; counter-reset: none; }
+.gstep { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 22px; align-items: start; border-top: 2px solid var(--ink); padding-top: 24px; }
+.gstep:not(:has(.gshot)) { grid-template-columns: 52px minmax(0, 1fr); }
+.gn { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--p); color: #fff; font: italic 400 1.6rem / 1 var(--serif); }
+.gt h3 { font: 400 1.6rem / 1.2 var(--serif); margin: 4px 0 8px; }
+.gt p { margin: 0 0 10px; max-width: 40rem; }
+.gt code { font-family: var(--mono); font-size: 0.9em; }
+.mini { margin: 8px 0; padding-inline-start: 1.3em; display: grid; gap: 6px; }
+.mini li::marker { color: var(--seal-text); font-weight: 700; }
+.gnote { font-size: 0.92rem; color: var(--muted); }
+.gshot { margin: 0; width: 180px; }
+.gshot .phone { width: 100%; }
+.gshot figcaption { margin-top: 14px; font: 500 0.72rem / 1.5 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+@media (max-width: 760px) {
+  .gstep, .gstep:not(:has(.gshot)) { grid-template-columns: 40px minmax(0, 1fr); gap: 14px; }
+  .gn { width: 38px; height: 38px; font-size: 1.3rem; }
+  .gshot { grid-column: 2; width: min(220px, 100%); }
+  .say { max-width: 94%; }
+}
+
+/* ── Language switch (header) ── */
+.lang-sw { display: inline-flex; align-items: center; height: 38px; padding: 0 14px; border: 1px solid var(--hair); border-radius: 999px; font: 700 0.95rem / 1 var(--ar); color: var(--ink); background: transparent; transition: border-color 0.2s, background 0.2s, color 0.2s; white-space: nowrap; }
+.lang-sw:hover { border-color: var(--ink); }
+.lang-sw:focus-visible { outline: 2px solid var(--seal); outline-offset: 2px; }
+@media (max-width: 520px) { .lang-sw { height: 34px; padding: 0 11px; } }
