@@ -132,7 +132,7 @@ PAIRS = [
  ("Your money. Your phone. <em>Nobody else.</em>", "مالك. هاتفك. <em>ولا أحد غيرك.</em>"),
  ("Download Rasid for Android. No Google Play account or cloud sign-in required.", "حمّل رصيد لأندرويد. بلا حساب Google Play وبلا تسجيل دخول سحابي."),
  ("<h2>Rasid v1.0.0</h2>", "<h2>رصيد الإصدار 1.0.0</h2>"),
- ("Signed release APK · 73 MB · Android 8.0+ (API 26)", "ملف APK موقَّع · 73 ميجابايت · أندرويد 8.0+ (API 26)"),
+ ("Signed release APK · 61 MB · Android 8.0+ (API 26)", "ملف APK موقَّع · 61 ميجابايت · أندرويد 8.0+ (API 26)"),
  ('Download APK <span aria-hidden="true">↓</span>', 'تحميل APK <span aria-hidden="true">↓</span>'),
  ("<h3>Download</h3><p>Save the APK to your Android phone with the button above.</p>", "<h3>حمّل الملف</h3><p>احفظ ملف APK على هاتفك الأندرويد بالزر أعلاه.</p>"),
  ("<h3>Allow the install</h3><p>Open the file from Downloads. If Android asks, allow your browser or file manager to <em>install unknown apps</em>.</p>", "<h3>اسمح بالتثبيت</h3><p>افتح الملف من التنزيلات. وإذا سأل أندرويد، اسمح لمتصفحك أو مدير الملفات بـ<em>تثبيت التطبيقات غير المعروفة</em>.</p>"),
